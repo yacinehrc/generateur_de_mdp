@@ -39,7 +39,7 @@ Un clic sur le bouton **Générer** produit instantanément un mot de passe alé
 
 ### Ajustement de la longueur
 
-Le slider permet de faire varier la longueur en temps réel entre 8 et 32 caractères. L'affichage sous le slider se met à jour dynamiquement à chaque déplacement.
+Le slider permet de faire varier la longueur entre 8 et 32 caractères. L'affichage sous le slider se met à jour dynamiquement à chaque déplacement.
 
 <img width="318" height="113" alt="Capture d&#39;écran 2026-06-27 124116" src="https://github.com/user-attachments/assets/8be5426d-f1aa-44c9-9b68-4be27ff3088e" />
 <img width="313" height="108" alt="Capture d&#39;écran 2026-06-27 124124" src="https://github.com/user-attachments/assets/f3cb9f26-0436-4004-a289-45451a6d1852" />
