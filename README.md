@@ -45,25 +45,6 @@ Le slider permet de faire varier la longueur entre 8 et 32 caractères. L'affich
 <img width="313" height="108" alt="Capture d&#39;écran 2026-06-27 124124" src="https://github.com/user-attachments/assets/f3cb9f26-0436-4004-a289-45451a6d1852" />
 <img width="314" height="126" alt="Capture d&#39;écran 2026-06-27 124130" src="https://github.com/user-attachments/assets/9733db5a-6090-40a5-a98c-53fb98f75adb" />
 
-
----
-
-## Installation
-
-> **Prérequis :** Python 3.8 ou supérieur.
-
-```bash
-# Cloner le dépôt
-git clone https://github.com/yacinehrc/mdp-generator.git
-cd mdp-generator
-
-# Installer la dépendance
-pip install customtkinter
-
-# Lancer l'application
-python MDP.py
-```
-
 ---
 
 ## Conclusion
